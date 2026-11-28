@@ -1,4 +1,8 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:3b4261&height=180&section=header&text=Isaac%20Obeng&fontSize=52&fontColor=c0caf5&fontAlignY=36&desc=Full-stack%20and%20React%20Native%20developer&descSize=18&descAlignY=58&animation=fadeIn" alt="Isaac Obeng" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:3b4261&height=180&section=header&text=Isaac%20Obeng&fontSize=52&fontColor=c0caf5&fontAlignY=36&desc=Full-stack%20and%20React%20Native%20developer&descSize=18&descAlignY=58&animation=fadeIn" />
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:e9ecf5,100:c3cbe6&height=180&section=header&text=Isaac%20Obeng&fontSize=52&fontColor=1a1b27&fontAlignY=36&desc=Full-stack%20and%20React%20Native%20developer&descSize=18&descAlignY=58&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:3b4261&height=180&section=header&text=Isaac%20Obeng&fontSize=52&fontColor=c0caf5&fontAlignY=36&desc=Full-stack%20and%20React%20Native%20developer&descSize=18&descAlignY=58&animation=fadeIn" alt="Isaac Obeng, full-stack and React Native developer" width="100%" />
+</picture>
 
 <p>
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=900&color=7AA2F7&vCenter=true&width=560&height=40&lines=Next.js+%C2%B7+TypeScript+%C2%B7+Node.js;React+Native+and+Expo+apps+for+iOS+and+Android;Building+ConfirmIT%2C+Sua+and+INSTRM;Based+in+Accra%2C+Ghana+%C2%B7+open+to+remote+roles" alt="Next.js, TypeScript, Node.js. React Native and Expo apps. Building ConfirmIT, Sua and INSTRM. Based in Accra, Ghana, open to remote roles." />
@@ -12,6 +16,7 @@ internal platforms. I'm open to remote roles.
 [Portfolio](https://ikedid.vercel.app) ·
 [LinkedIn](https://linkedin.com/in/isaac-obeng-obeng) ·
 [X](https://x.com/ike_did) ·
+[WhatsApp](https://wa.me/233245908421) ·
 [Email](mailto:obengebenezer01@gmail.com) ·
 [Full-stack CV](https://ikedid.vercel.app/cv/isaac-obeng-resume.pdf) ·
 [Mobile CV](https://ikedid.vercel.app/cv/isaac-obeng-resume-mobile.pdf)
@@ -68,7 +73,7 @@ Most of these repositories are private. Each image and link opens the live produ
       <a href="https://opendock.pages.dev"><img src="assets/opendock-web-home.webp" alt="OpenDock website with the headline The Windows taskbar, rebuilt in the open" width="100%" /></a>
       <h3><a href="https://opendock.pages.dev">OpenDock</a></h3>
       <p>An open-source, privacy-first replacement for the Windows taskbar: a dock with live window previews, widgets and an automation studio. No account, no telemetry.</p>
-      <sub><a href="https://opendock.pages.dev">opendock.pages.dev</a></sub>
+      <sub><a href="https://opendock.pages.dev">opendock.pages.dev</a> · <a href="https://github.com/deathboy20/OpenDock">source</a></sub>
     </td>
   </tr>
 </table>
@@ -136,6 +141,11 @@ storefront, prices in cedis), [Jhay's Media](https://jhaysmedia.vercel.app)
   <img alt="Contribution graph animation" src="https://raw.githubusercontent.com/isaacobenzy/isaacobenzy/output/github-snake.svg" />
 </picture>
 
+### Recent public activity
+
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
+
 ## Experience
 
 - **Full-Stack Software Developer**, Soko Aerial Robotics, Sep 2026 to present
@@ -148,10 +158,15 @@ storefront, prices in cedis), [Jhay's Media](https://jhaysmedia.vercel.app)
 
 ## Contact
 
-For roles or freelance work, email
+For roles or freelance work, message me on
+[WhatsApp](https://wa.me/233245908421), email
 [obengebenezer01@gmail.com](mailto:obengebenezer01@gmail.com) or see the
 [portfolio](https://ikedid.vercel.app). CVs:
 [full-stack](https://ikedid.vercel.app/cv/isaac-obeng-resume.pdf) and
 [mobile](https://ikedid.vercel.app/cv/isaac-obeng-resume-mobile.pdf).
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b4261,100:1a1b27&height=100&section=footer" alt="" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:3b4261,100:1a1b27&height=100&section=footer" />
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:c3cbe6,100:e9ecf5&height=100&section=footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b4261,100:1a1b27&height=100&section=footer" alt="" width="100%" />
+</picture>
