@@ -12,7 +12,9 @@ internal platforms. I'm open to remote roles.
 [Portfolio](https://ikedid.vercel.app) ·
 [LinkedIn](https://linkedin.com/in/isaac-obeng-obeng) ·
 [X](https://x.com/ike_did) ·
-[Email](mailto:obengebenezer01@gmail.com)
+[Email](mailto:obengebenezer01@gmail.com) ·
+[Full-stack CV](https://ikedid.vercel.app/cv/isaac-obeng-resume.pdf) ·
+[Mobile CV](https://ikedid.vercel.app/cv/isaac-obeng-resume-mobile.pdf)
 
 ## Now
 
@@ -24,18 +26,57 @@ internal platforms. I'm open to remote roles.
 
 ## Selected work
 
-Most of these repositories are private. Each live link goes to the running product.
+Most of these repositories are private. Each image and link opens the live product.
 
-| Project | What it is | Link |
-| --- | --- | --- |
-| **ConfirmIT** | Payment identity for African commerce. Merchants get a permanent @handle, a public profile and a storefront QR code, so buyers can check who they are paying before money moves. React Native app built with Expo. | [confirmit.expo.app](https://confirmit.expo.app) |
-| **Sua** | Free, hands-on courses that run in the browser ("sua" means learn in Twi). Courses run from system administration and cybersecurity, with real lab captures, to building apps, sound engineering and small-business skills, with in-lesson tools such as an EQ and a series planner. | [sua-6c6.pages.dev](https://sua-6c6.pages.dev) |
-| **LearnHub** | An academic learning workspace for university study: course catalogue, quizzes, progress tracking and a moderated library of PDFs, videos and past questions, with lecturer and admin tools. | [learnhub-gh.vercel.app](https://learnhub-gh.vercel.app) |
-| **INSTRM** | Live streaming from the browser to YouTube, Twitch, Facebook and a private page at the same time. Includes a browser studio with a live canvas, scene presets and layered overlays. | [instrm.com](https://www.instrm.com) |
-| **Susu Circle** | A digital susu (rotating savings) platform. Members join plans run by verified administrators, track contributions and see payout schedules. | [susu-circle-two.vercel.app](https://susu-circle-two.vercel.app) |
-| **OpenDock** | An open-source, privacy-first replacement for the Windows taskbar: a dock with live window previews, widgets and an automation studio. Local-first, no account, no telemetry. | [opendock.pages.dev](https://opendock.pages.dev) |
-| **Link Safety Checker** | Paste a suspicious link, or use the browser extension, and get a Safe, Suspicious or Dangerous verdict with the reasons behind it. | [vulnurability-extension.vercel.app](https://vulnurability-extension.vercel.app) |
-| **ATU LSMP** | A student services marketplace for Accra Technical University: tutoring, tech support and other campus services. | [atulsmp.vercel.app](https://atulsmp.vercel.app) |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://confirmit.expo.app"><img src="assets/confirmit-web-services.webp" alt="ConfirmIT services page listing merchant identity, recipient checks, payment confirmation and public profiles" width="100%" /></a>
+      <h3><a href="https://confirmit.expo.app">ConfirmIT</a></h3>
+      <p>Payment identity for African commerce. Merchants get a permanent @handle, a public profile and a storefront QR code, so buyers can check who they are paying before money moves. React Native and Expo.</p>
+      <sub><a href="https://confirmit.expo.app">confirmit.expo.app</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://sua-6c6.pages.dev"><img src="assets/sua-web-home.jpg" alt="Sua home page with the headline Learn a real skill by doing it and the course filters" width="100%" /></a>
+      <h3><a href="https://sua-6c6.pages.dev">Sua</a></h3>
+      <p>Free, hands-on courses in the browser ("sua" means learn in Twi): 23 courses and 267 lessons, from system administration and cybersecurity with real lab captures to building apps and small-business skills.</p>
+      <sub><a href="https://sua-6c6.pages.dev">sua-6c6.pages.dev</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://www.instrm.com"><img src="assets/instrm-studio-web.webp" alt="INSTRM browser studio with a live canvas, scene presets and a layers panel" width="100%" /></a>
+      <h3><a href="https://www.instrm.com">INSTRM</a></h3>
+      <p>Live streaming from the browser to YouTube, Twitch, Facebook and a private page at the same time, with a browser studio, scene presets and layered overlays.</p>
+      <sub><a href="https://www.instrm.com">instrm.com</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://learnhub-gh.vercel.app"><img src="assets/learnhub-web-home.webp" alt="LearnHub home page with cards for the resource library, video learning and progress tracking" width="100%" /></a>
+      <h3><a href="https://learnhub-gh.vercel.app">LearnHub</a></h3>
+      <p>An academic learning workspace for university study: course catalogue, quizzes, progress tracking and a moderated library of PDFs, videos and past questions.</p>
+      <sub><a href="https://learnhub-gh.vercel.app">learnhub-gh.vercel.app</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://susu-circle-two.vercel.app"><img src="assets/susu-circle-web-home.webp" alt="Susu Circle home page describing a digital rotating savings platform" width="100%" /></a>
+      <h3><a href="https://susu-circle-two.vercel.app">Susu Circle</a></h3>
+      <p>A digital susu (rotating savings) platform. Members join plans run by verified administrators, track contributions and see payout schedules.</p>
+      <sub><a href="https://susu-circle-two.vercel.app">susu-circle-two.vercel.app</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://opendock.pages.dev"><img src="assets/opendock-web-home.webp" alt="OpenDock website with the headline The Windows taskbar, rebuilt in the open" width="100%" /></a>
+      <h3><a href="https://opendock.pages.dev">OpenDock</a></h3>
+      <p>An open-source, privacy-first replacement for the Windows taskbar: a dock with live window previews, widgets and an automation studio. No account, no telemetry.</p>
+      <sub><a href="https://opendock.pages.dev">opendock.pages.dev</a></sub>
+    </td>
+  </tr>
+</table>
+
+Also live: [Link Safety Checker](https://vulnurability-extension.vercel.app)
+(paste a suspicious link and get a Safe, Suspicious or Dangerous verdict with
+reasons) and [ATU LSMP](https://atulsmp.vercel.app) (a student services
+marketplace for Accra Technical University).
 
 Client sites: [Don Luxury Products](https://donluxuryproducts.com) (fragrance
 storefront, prices in cedis), [Jhay's Media](https://jhaysmedia.vercel.app)
@@ -109,6 +150,8 @@ storefront, prices in cedis), [Jhay's Media](https://jhaysmedia.vercel.app)
 
 For roles or freelance work, email
 [obengebenezer01@gmail.com](mailto:obengebenezer01@gmail.com) or see the
-[portfolio](https://ikedid.vercel.app), which has both CVs.
+[portfolio](https://ikedid.vercel.app). CVs:
+[full-stack](https://ikedid.vercel.app/cv/isaac-obeng-resume.pdf) and
+[mobile](https://ikedid.vercel.app/cv/isaac-obeng-resume-mobile.pdf).
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b4261,100:1a1b27&height=100&section=footer" alt="" width="100%" />
