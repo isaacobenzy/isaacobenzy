@@ -1,329 +1,172 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:3b4261&height=180&section=header&text=Isaac%20Obeng&fontSize=52&fontColor=c0caf5&fontAlignY=36&desc=Full-stack%20and%20React%20Native%20developer&descSize=18&descAlignY=58&animation=fadeIn" />
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:e9ecf5,100:c3cbe6&height=180&section=header&text=Isaac%20Obeng&fontSize=52&fontColor=1a1b27&fontAlignY=36&desc=Full-stack%20and%20React%20Native%20developer&descSize=18&descAlignY=58&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:3b4261&height=180&section=header&text=Isaac%20Obeng&fontSize=52&fontColor=c0caf5&fontAlignY=36&desc=Full-stack%20and%20React%20Native%20developer&descSize=18&descAlignY=58&animation=fadeIn" alt="Isaac Obeng, full-stack and React Native developer" width="100%" />
+</picture>
 
-# 💫 About Me
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=900&color=7AA2F7&vCenter=true&width=560&height=40&lines=Next.js+%C2%B7+TypeScript+%C2%B7+Node.js;React+Native+and+Expo+apps+for+iOS+and+Android;Building+ConfirmIT%2C+Sua+and+INSTRM;Based+in+Accra%2C+Ghana+%C2%B7+open+to+remote+roles" alt="Next.js, TypeScript, Node.js. React Native and Expo apps. Building ConfirmIT, Sua and INSTRM. Based in Accra, Ghana, open to remote roles." />
+</p>
 
-Hey there! 👋 I'm Isaac Obeng, a **Creative Vibe Coder** and Full-Stack Developer & AI/ML Engineer based in Accra, Ghana. I'm passionate about building modern, user-centric applications that blend innovation with technical excellence.
+Full-stack and React Native developer in Accra, Ghana. I build web platforms
+with Next.js, TypeScript and Node.js, and cross-platform mobile apps with
+React Native and Expo. I work full-time at Soko Aerial Robotics, building
+internal platforms. I'm open to remote roles.
 
-- 🔭 I’m currently working on **Nexoria** (multi-tenant live streaming platform) and **Ikedid** (macOS-inspired portfolio UI)
-- 🌱 I’m currently learning more about advanced AI/ML, geospatial systems, and backend architectures
-- 👯 I’m looking to collaborate on any exciting projects!
-- 📫 How to reach me: obengebenezer01@gmail.com
-- ⚡ Fun fact: I love blending creative design with clean code!
+[Portfolio](https://ikedid.vercel.app) ·
+[LinkedIn](https://linkedin.com/in/isaac-obeng-obeng) ·
+[X](https://x.com/ike_did) ·
+[WhatsApp](https://wa.me/233245908421) ·
+[Email](mailto:obengebenezer01@gmail.com) ·
+[Full-stack CV](https://ikedid.vercel.app/cv/isaac-obeng-resume.pdf) ·
+[Mobile CV](https://ikedid.vercel.app/cv/isaac-obeng-resume-mobile.pdf)
 
-## 🌐 Socials
+## Now
 
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/47_iceman)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/isaac-obeng-obeng)
-[![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/ike_did)
-[![Portfolio](https://img.shields.io/badge/Portfolio-ikedid.vercel.app-blue?logo=vercel)](https://ikedid.vercel.app/)
+- **Full-Stack Software Developer, Soko Aerial Robotics** (Sep 2026 to present).
+  I build internal web platforms for the company, including dashboards, a
+  meeting platform and a private video platform. That covers React front ends,
+  Node.js services and real-time data, from requirements through testing and
+  deployment.
 
-# 💻 Tech Stack
+## Selected work
 
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Expo](https://img.shields.io/badge/expo-1C1E24?style=for-the-badge&logo=expo&logoColor=#D04A37)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
+Most of these repositories are private. Each image and link opens the live product.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://confirmit.expo.app"><img src="assets/confirmit-web-services.webp" alt="ConfirmIT services page listing merchant identity, recipient checks, payment confirmation and public profiles" width="100%" /></a>
+      <h3><a href="https://confirmit.expo.app">ConfirmIT</a></h3>
+      <p>Payment identity for African commerce. Merchants get a permanent @handle, a public profile and a storefront QR code, so buyers can check who they are paying before money moves. React Native and Expo.</p>
+      <sub><a href="https://confirmit.expo.app">confirmit.expo.app</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://sua-6c6.pages.dev"><img src="assets/sua-web-home.jpg" alt="Sua home page with the headline Learn a real skill by doing it and the course filters" width="100%" /></a>
+      <h3><a href="https://sua-6c6.pages.dev">Sua</a></h3>
+      <p>Free, hands-on courses in the browser ("sua" means learn in Twi): 23 courses and 267 lessons, from system administration and cybersecurity with real lab captures to building apps and small-business skills.</p>
+      <sub><a href="https://sua-6c6.pages.dev">sua-6c6.pages.dev</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://www.instrm.com"><img src="assets/instrm-studio-web.webp" alt="INSTRM browser studio with a live canvas, scene presets and a layers panel" width="100%" /></a>
+      <h3><a href="https://www.instrm.com">INSTRM</a></h3>
+      <p>Live streaming from the browser to YouTube, Twitch, Facebook and a private page at the same time, with a browser studio, scene presets and layered overlays.</p>
+      <sub><a href="https://www.instrm.com">instrm.com</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://learnhub-gh.vercel.app"><img src="assets/learnhub-web-home.webp" alt="LearnHub home page with cards for the resource library, video learning and progress tracking" width="100%" /></a>
+      <h3><a href="https://learnhub-gh.vercel.app">LearnHub</a></h3>
+      <p>An academic learning workspace for university study: course catalogue, quizzes, progress tracking and a moderated library of PDFs, videos and past questions.</p>
+      <sub><a href="https://learnhub-gh.vercel.app">learnhub-gh.vercel.app</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://susu-circle-two.vercel.app"><img src="assets/susu-circle-web-home.webp" alt="Susu Circle home page describing a digital rotating savings platform" width="100%" /></a>
+      <h3><a href="https://susu-circle-two.vercel.app">Susu Circle</a></h3>
+      <p>A digital susu (rotating savings) platform. Members join plans run by verified administrators, track contributions and see payout schedules.</p>
+      <sub><a href="https://susu-circle-two.vercel.app">susu-circle-two.vercel.app</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://opendock.pages.dev"><img src="assets/opendock-web-home.webp" alt="OpenDock website with the headline The Windows taskbar, rebuilt in the open" width="100%" /></a>
+      <h3><a href="https://opendock.pages.dev">OpenDock</a></h3>
+      <p>An open-source, privacy-first replacement for the Windows taskbar: a dock with live window previews, widgets and an automation studio. No account, no telemetry.</p>
+      <sub><a href="https://opendock.pages.dev">opendock.pages.dev</a> · <a href="https://github.com/deathboy20/OpenDock">source</a></sub>
+    </td>
+  </tr>
+</table>
+
+Also live: [Link Safety Checker](https://vulnurability-extension.vercel.app)
+(paste a suspicious link and get a Safe, Suspicious or Dangerous verdict with
+reasons) and [ATU LSMP](https://atulsmp.vercel.app) (a student services
+marketplace for Accra Technical University).
+
+Client sites: [Don Luxury Products](https://donluxuryproducts.com) (fragrance
+storefront, prices in cedis), [Jhay's Media](https://jhaysmedia.vercel.app)
+(news and campus media) and [TAC Youth](https://tac-youthpage.vercel.app)
+(Apostolic Church Ghana youth ministry).
+
+### Also built
+
+- **Isaac Sec**: a defensive cybersecurity assistant fine-tuned from
+  Qwen3-4B-Instruct with Unsloth QLoRA on a free Colab T4. It is exported as a
+  2.4 GB Q4_K_M GGUF that runs fully offline in Ollama on a CPU-only laptop.
+- **Website Security Scanner**: a Python web-security scanner with a dashboard
+  and a CI-friendly CLI. It exports HTML, Markdown, PDF and JSON reports
+  through plugin analyzers.
+- **AsterCare**: a desktop hospital management system covering patient
+  registration, scheduling, records, billing, role-based access and audit logs.
+
+## Stack
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-1C1E24?style=for-the-badge&logo=expo&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=FFDD54)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=firebase&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
-![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=for-the-badge&logo=webrtc)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-
-# 📊 GitHub Stats
-
-![](https://github-readme-stats.vercel.app/api?username=isaacobenzy&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=isaacobenzy&theme=tokyonight&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=isaacobenzy&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-
-![](https://github-profile-trophy.vercel.app/?username=isaacobenzy&theme=algolia&no-frame=false&no-bg=false&margin-w=4)
-
-### ✍️ Random Dev Quote
-
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
----
-
-# 🚀 Development Portfolio
-
-Welcome to my comprehensive development workspace! This repository showcases a diverse collection of web applications, mobile apps, machine learning projects, and geospatial tools built with modern technologies.
-
-## 📋 Table of Contents
-
-- [🎯 Featured Projects](#-featured-projects)
-- [🌐 Web Applications](#-web-applications)
-- [📱 Mobile Applications](#-mobile-applications)
-- [🤖 Machine Learning & AI](#-machine-learning--ai)
-- [🌍 Geospatial & OSINT](#-geospatial--osint)
-- [🔧 Backend Services](#-backend-services)
-- [✨ Landing Pages & Demos](#-landing-pages--demos)
-- [🛠️ Technologies Used](#️-technologies-used)
-- [📊 Project Statistics](#-project-statistics)
-
-## 🎯 Featured Projects
-
-### 1. **Ikedid (macOS Tahoe UI)** - `projects/ikedid/`
-A macOS-inspired desktop experience portfolio built with React, Tailwind CSS, Framer Motion, and Radix UI. Features traffic-light window controls, draggable/resizable windows, Dock, and apps for Resume, Projects, Skills, Contact, and AI Assistant.
-**Live**: https://ikedid.vercel.app/
-
-### 2. **Nexoria** - `nexoria/`
-Professional multi-tenant live streaming platform with WebRTC master control, multi-camera contributors, RTMP ingest, and simulcast to YouTube/Facebook. Built with Next.js, Node.js, Socket.io, Firebase, and Spring Boot.
-
-### 3. **Cyber News Monitor** - `SOKO/todo/cyber-news-monitor/`
-React+TypeScript dashboard for curated cybersecurity news and OSINT across global, Ghana, and Africa regions.
-
-### 4. **Tactical Command Hub (SENTINEL)** - `SOKO/todo/tactical-command-hub/`
-Standalone briefing dashboard for press, ops, intel with Firebase integration and full-screen presentation mode.
-
-### 5. **Apex Invest Platform** - `apex-invest-platform/`
-Professional VR investment platform with Supabase auth, investment plans, wallet management, and PWA support.
-
-### 6. **BetLive** - `betlive-app/`
-Social betting mobile app with React Native/Expo, live odds, social rooms, wallet system, and dark/light themes.
-
-### 7. **VideoRAG / Vimo** - `SOKO/videorag/`
-Agentic video understanding platform with conversational AI, RAG for long videos, and multi-modal processing.
-
-### 8. **GeoSentinel** - `SOKO/GeoSentinel/`
-Geospatial monitoring platform with real-time flight/vessel tracking, OSINT, dark web search, and AI assistant.
-
-## 🌐 Web Applications
-
-### 🚗 Ed-Car-Rental
-**Location**: `JBlimities/Ed-Car-Rental/`
-A modern car rental platform built with React and Firebase, featuring a sleek user interface and real-time booking capabilities.
-**Tech Stack**: React 18, TypeScript, TailwindCSS, Firebase
-
-### 🏢 Edcar-CMS
-**Location**: `JBlimities/Edcar-CMS/`
-Content Management System for the Ed-Car-Rental platform, providing administrative controls and data management.
-**Tech Stack**: React 18, TypeScript, Firebase, Axios
-
-### 🛡️ Cyber News Monitor
-**Location**: `SOKO/todo/cyber-news-monitor/`
-React+TypeScript dashboard for curated cybersecurity news and OSINT across global, Ghana, and Africa.
-**Tech Stack**: React, TypeScript, TailwindCSS, Vite
-
-### 🎖️ Tactical Command Hub (SENTINEL)
-**Location**: `SOKO/todo/tactical-command-hub/`
-Standalone briefing dashboard for press, ops, intel with Firebase integration and full-screen presentation.
-**Tech Stack**: React 19, TypeScript, Vite, TanStack Router, TanStack Query, Firebase, TailwindCSS, Google Maps API
-
-### 📺 Nexoria
-**Location**: `nexoria/`
-Professional multi-tenant live streaming with WebRTC master control, multi-camera contributors, RTMP simulcast.
-**Tech Stack**: Next.js, React, TypeScript, Node.js/Express, Socket.io, Firebase, Spring Boot, Docker, MediaMTX, FFmpeg
-
-### 💰 Apex Invest Platform
-**Location**: `apex-invest-platform/`
-Professional VR investment platform with Supabase auth, investment plans, wallet management, PWA support.
-**Tech Stack**: React, TypeScript, Vite, TailwindCSS, shadcn/ui, Zustand, Supabase
-
-### 🗺️ Mission-Planner
-Interactive mission planning application with mapping capabilities and advanced UI animations.
-**Tech Stack**: React 19, TypeScript, TailwindCSS 4.0, Leaflet, Framer Motion, Zustand
-
-### 📹 Video-Stream
-Real-time video streaming application with WebRTC integration and modern React architecture.
-**Tech Stack**: React 19, TypeScript, Vite, TailwindCSS 4.0, OpenVidu, Socket.io
-
-### 🎥 Stream-Soko
-A comprehensive streaming platform built with Next.js, featuring advanced UI components and modern design patterns.
-**Tech Stack**: Next.js 14, Radix UI, TailwindCSS, HLS.js, date-fns
-
-### 🏫 School Marketplace (Atulsmp)
-**Location**: `atulsmp/`
-A comprehensive marketplace platform for educational resources and services.
-**Tech Stack**: React, Firebase, EmailJS, Framer Motion, Lucide React
-
-### 🎓 Edu-Request
-**Location**: `edu-request/`
-Educational request management system featuring a full-stack architecture.
-**Tech Stack**: React, Vite, Node.js (Backend), Shadcn UI
-
-### 🌸 Fragrance Studio
-**Location**: `fragrance-studio/`
-Elegant e-commerce showcase for fragrances, utilizing modern UI components.
-**Tech Stack**: React, Radix UI (Shadcn), Vite
-
-### 📍 Soko Dashboard (Geolocator)
-**Location**: `geolocator/`
-Location-based dashboard featuring interactive maps and real-time data visualization.
-**Tech Stack**: React, Supabase, Firebase, Leaflet, Exifr
-
-### 💻 Ikedid (Desktop UI Sim)
-**Location**: `projects/ikedid/`
-Interactive web-based desktop interface simulation mimicking a modern OS environment.
-**Tech Stack**: React, Radix UI, Framer Motion, TailwindCSS, Vite
-
-### 🧪 Mobile Tester AI
-**Location**: `MobileTester/`
-Next.js application integrated with Google GenKit AI for automated testing workflows.
-**Tech Stack**: Next.js, Google GenKit AI, Radix UI, Firebase
-
-### 🛍️ CloudMart
-**Location**: `acw-en-project/`
-A simple static e-commerce demo website featuring an AI-powered chat widget.
-**Tech Stack**: Python (Flask), Docker, GenAI
-
-## 📱 Mobile Applications
-
-### ⚽ BetLive
-**Location**: `betlive-app/`
-Social betting platform with live odds, social rooms, wallet system, dark/light themes.
-**Tech Stack**: React Native, Expo 54, TypeScript, Zustand, Expo Router, Reanimated, TanStack Query
-
-### 📱 DevArena Mobile
-**Location**: `Mobile-App-DevArena/`
-A comprehensive mobile application built with React Native and Expo, featuring Firebase integration.
-**Tech Stack**: React Native, Expo 53, Firebase, React Navigation, AsyncStorage
-
-### 🔍 Seeker Mobile
-**Location**: `Mobile-dev/seeker-mobile/`
-Advanced mobile application with Expo Router, Supabase integration, and comprehensive mobile features.
-**Tech Stack**: React Native, Expo 54, Expo Router 6.0, Supabase, NativeWind, React Native Maps, Lottie
-
-## 🤖 Machine Learning & AI
-
-### 🎬 VideoRAG / Vimo
-**Location**: `SOKO/videorag/` & `Internships/videorag/`
-Agentic video understanding platform with conversational AI, RAG for long videos, multi-modal processing.
-**Tech Stack**: Python, Flask, VideoRAG, TypeScript, React, Vite, TailwindCSS
-
-### 📈 Sales Prediction System
-ML application with 8 regression algorithms for sales forecasting and trend analysis.
-**Tech Stack**: Python, Streamlit, Scikit-learn, Pandas, Matplotlib, Plotly
-
-### 🚦 Traffic Sign Recognition
-Computer vision application for real-time traffic sign classification and prediction.
-**Tech Stack**: Python, Streamlit, Scikit-learn, OpenCV
-
-### 🎞️ Movie Recommendation System
-Advanced recommendation engine using collaborative and content-based filtering.
-**Tech Stack**: Python, Streamlit, Scikit-learn, Collaborative Filtering
-
-### 📊 Stock Price Prediction
-Time series forecasting application using LSTM neural networks for stock price prediction.
-**Tech Stack**: Python, Streamlit, TensorFlow, LSTM, ARIMA
-
-### 🎵 Music Genre Classification
-Audio processing and classification system for automatic music genre identification.
-**Tech Stack**: Python, Streamlit, Scikit-learn, Audio Processing
-
-### 🤖 MTN Chatbot
-**Location**: `MTNChatbot/`
-AI-powered chatbot application built with Streamlit and modern NLP technologies.
-**Tech Stack**: Streamlit, Groq API, PyPDF2, Scikit-learn
-
-## 🌍 Geospatial & OSINT
-
-### 🌍 GeoSentinel
-**Location**: `SOKO/GeoSentinel/`
-Geospatial monitoring platform with real-time flight/vessel tracking, OSINT, dark web search, AI assistant.
-**Tech Stack**: Python, Flask, YOLO, Ollama, Tor, TomTom Maps, ADSB.one, AISstream.io
-
-## 🔧 Backend Services
-
-### 📝 Forms Data Service
-**Location**: `Backend/formsdata/`
-Go-based web service for handling form submissions with MongoDB integration and CSRF protection.
-**Tech Stack**: Go 1.21, MongoDB, Gorilla CSRF
-
-### 📡 StreamPro Server
-**Location**: `Streampro-server/`
-Custom backend server for meetings and live streaming support.
-**Tech Stack**: Node.js, Express, Socket.io, Firebase
-
-### ☁️ Teams Functions
-**Location**: `Teams-Functions/`
-Serverless backend logic implemented using Firebase Cloud Functions.
-**Tech Stack**: TypeScript, Firebase Cloud Functions, Firebase Admin
-
-## ✨ Landing Pages & Demos
-
-### ✈️ Aerius Pro
-**Location**: `AeriusPro/`
-Modern landing page for a flight technology concept with a contact form backend.
-**Tech Stack**: HTML5, CSS3, JavaScript, Node.js (Server)
-
-### 📰 4Star Media
-**Location**: `projects/4star_media.github.io/`
-Media agency landing page.
-
-## 🛠️ Technologies Used
-
-### Frontend
-- **React** (18, 19) & **Next.js**
-- **TypeScript** & **JavaScript**
-- **TailwindCSS** & **shadcn/ui** & **Radix UI**
-- **Vite** & **Framer Motion**
-
-### Mobile
-- **React Native** & **Expo** (53, 54)
-- **NativeWind** & **Expo Router**
-
-### Backend & Database
-- **Node.js** & **Express**
-- **Go** (Golang)
-- **Firebase** (Auth, Firestore, Functions, Storage)
-- **Supabase**
-- **MongoDB**
-
-### AI & Machine Learning
-- **Python** & **Streamlit**
-- **Scikit-learn** & **TensorFlow** & **PyTorch**
-- **Google GenKit** & **Groq API** & **VideoRAG**
-
-### Geospatial & Streaming
-- **Leaflet** & **Google Maps API** & **TomTom**
-- **WebRTC** & **Socket.io** & **MediaMTX** & **FFmpeg** & **RTMP**
-- **ADSB.one** & **AISstream.io**
-
-### DevOps & Tools
-- **Git** & **Docker** & **Vercel**
-- **ESLint** & **Prettier**
-- **Figma**
-
-## 📊 Project Statistics
-
-- **Total Projects**: 30+
-- **Web Applications**: 18 diverse projects
-- **Mobile Applications**: 4 comprehensive apps
-- **AI/ML Projects**: 8+ suites
-- **Backend Services**: 4 dedicated services
-- **Geospatial/OSINT**: 2 specialized tools
-
-## 🚀 Getting Started
-
-Each project contains its own README with specific setup instructions. Generally:
-
-1. **Web Projects**: `npm install` → `npm run dev`
-2. **Mobile Projects**: `npm install` → `expo start`
-3. **Python/ML Projects**: `pip install -r requirements.txt` → `streamlit run app.py` (or `python app.py`)
-4. **Go Projects**: `go mod tidy` → `go run main.go`
-5. **Docker Projects**: `docker compose up -d`
-
-## 📞 Contact
-
-This portfolio demonstrates expertise in Full-stack web development, Mobile application development, Machine Learning, Geospatial systems, and Backend architecture.
-
-- **Portfolio**: https://ikedid.vercel.app/
-- **GitHub**: https://github.com/isaacobenzy
-- **LinkedIn**: https://linkedin.com/in/isaac-obeng-obeng
-- **Email**: obengebenezer01@gmail.com
-
----
-
-*Last updated: June 2026* ✨
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=for-the-badge&logo=webrtc&logoColor=white)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
+![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=for-the-badge&logo=leaflet&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+
+## GitHub activity
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=isaacobenzy&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true" alt="GitHub stats for isaacobenzy" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=isaacobenzy&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" height="165" />
+</p>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=isaacobenzy&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/isaacobenzy/isaacobenzy/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/isaacobenzy/isaacobenzy/output/github-snake.svg" />
+  <img alt="Contribution graph animation" src="https://raw.githubusercontent.com/isaacobenzy/isaacobenzy/output/github-snake.svg" />
+</picture>
+
+### Recent public activity
+
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
+
+## Experience
+
+- **Full-Stack Software Developer**, Soko Aerial Robotics, Sep 2026 to present
+- **Software Engineer (National Service)**, Soko Aerial Robotics, Sep 2025 to
+  Aug 2026. Built React and Leaflet GIS dashboards with Firebase real-time
+  data for operational teams, and reviewed code for junior developers.
+- **Software Development Intern**, Techten Planet, Aug 2023 to Jul 2024. Built
+  features for a cross-platform iOS and Android e-commerce app in React Native
+  and Firebase.
+
+## Contact
+
+For roles or freelance work, message me on
+[WhatsApp](https://wa.me/233245908421), email
+[obengebenezer01@gmail.com](mailto:obengebenezer01@gmail.com) or see the
+[portfolio](https://ikedid.vercel.app). CVs:
+[full-stack](https://ikedid.vercel.app/cv/isaac-obeng-resume.pdf) and
+[mobile](https://ikedid.vercel.app/cv/isaac-obeng-resume-mobile.pdf).
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:3b4261,100:1a1b27&height=100&section=footer" />
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:c3cbe6,100:e9ecf5&height=100&section=footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b4261,100:1a1b27&height=100&section=footer" alt="" width="100%" />
+</picture>
