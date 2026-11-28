@@ -27,7 +27,8 @@ Most of these repositories are private. Each live link goes to the running produ
 
 | Project | What it is | Link |
 | --- | --- | --- |
-| **ConfirmIT** | Payment identity for African commerce. Merchants get a permanent @handle, a public profile and a storefront QR code, so buyers can check who they are paying before money moves. React Native app with a web preview. | [confirm-it.vercel.app](https://confirm-it.vercel.app) |
+| **ConfirmIT** | Payment identity for African commerce. Merchants get a permanent @handle, a public profile and a storefront QR code, so buyers can check who they are paying before money moves. React Native app built with Expo. | [confirmit.expo.app](https://confirmit.expo.app) |
+| **Sua** | Free, hands-on courses that run in the browser ("sua" means learn in Twi). Courses run from system administration and cybersecurity, with real lab captures, to building apps, sound engineering and small-business skills, with in-lesson tools such as an EQ and a series planner. | [sua-6c6.pages.dev](https://sua-6c6.pages.dev) |
 | **LearnHub** | An academic learning workspace for university study: course catalogue, quizzes, progress tracking and a moderated library of PDFs, videos and past questions, with lecturer and admin tools. | [learnhub-gh.vercel.app](https://learnhub-gh.vercel.app) |
 | **INSTRM** | Live streaming from the browser to YouTube, Twitch, Facebook and a private page at the same time. Includes a browser studio with a live canvas, scene presets and layered overlays. | [instrm.com](https://www.instrm.com) |
 | **Susu Circle** | A digital susu (rotating savings) platform. Members join plans run by verified administrators, track contributions and see payout schedules. | [susu-circle-two.vercel.app](https://susu-circle-two.vercel.app) |
@@ -53,15 +54,39 @@ storefront, prices in cedis), [Jhay's Media](https://jhaysmedia.vercel.app)
 
 ## Stack
 
-| Area | Tools |
-| --- | --- |
-| Mobile | React Native, Expo, Expo Router, EAS Build and Update, Zustand |
-| Frontend | React, Next.js, TypeScript, Tailwind CSS, Vite, Radix UI, Motion |
-| Backend | Node.js, NestJS, Express, REST APIs, JWT and OAuth, Python, FastAPI |
-| Data | PostgreSQL, Prisma, Drizzle ORM, Firebase, Firestore, Redis |
-| Real-time and maps | WebRTC, Socket.IO, HLS.js, Leaflet, Google Maps |
-| Quality and delivery | Playwright, Jest, ESLint, GitHub Actions, Vercel |
-| AI and ML | Unsloth QLoRA, Hugging Face, transformers and TRL, GGUF, Ollama |
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-1C1E24?style=for-the-badge&logo=expo&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=FFDD54)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=firebase&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=for-the-badge&logo=webrtc&logoColor=white)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
+![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=for-the-badge&logo=leaflet&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+
+## GitHub activity
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=isaacobenzy&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true" alt="GitHub stats for isaacobenzy" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=isaacobenzy&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" height="165" />
+</p>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=isaacobenzy&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
 ## Experience
 
