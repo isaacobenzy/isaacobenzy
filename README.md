@@ -1,4 +1,8 @@
-# Isaac Obeng
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:3b4261&height=180&section=header&text=Isaac%20Obeng&fontSize=52&fontColor=c0caf5&fontAlignY=36&desc=Full-stack%20and%20React%20Native%20developer&descSize=18&descAlignY=58&animation=fadeIn" alt="Isaac Obeng" width="100%" />
+
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=900&color=7AA2F7&vCenter=true&width=560&height=40&lines=Next.js+%C2%B7+TypeScript+%C2%B7+Node.js;React+Native+and+Expo+apps+for+iOS+and+Android;Building+ConfirmIT%2C+Sua+and+INSTRM;Based+in+Accra%2C+Ghana+%C2%B7+open+to+remote+roles" alt="Next.js, TypeScript, Node.js. React Native and Expo apps. Building ConfirmIT, Sua and INSTRM. Based in Accra, Ghana, open to remote roles." />
+</p>
 
 Full-stack and React Native developer in Accra, Ghana. I build web platforms
 with Next.js, TypeScript and Node.js, and cross-platform mobile apps with
@@ -17,9 +21,6 @@ internal platforms. I'm open to remote roles.
   meeting platform and a private video platform. That covers React front ends,
   Node.js services and real-time data, from requirements through testing and
   deployment.
-- **Cybersecurity at Accra Technical University** (in progress, expected Aug
-  2027). The course covers digital forensics, network security and server
-  administration.
 
 ## Selected work
 
@@ -88,6 +89,12 @@ storefront, prices in cedis), [Jhay's Media](https://jhaysmedia.vercel.app)
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=isaacobenzy&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/isaacobenzy/isaacobenzy/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/isaacobenzy/isaacobenzy/output/github-snake.svg" />
+  <img alt="Contribution graph animation" src="https://raw.githubusercontent.com/isaacobenzy/isaacobenzy/output/github-snake.svg" />
+</picture>
+
 ## Experience
 
 - **Full-Stack Software Developer**, Soko Aerial Robotics, Sep 2026 to present
@@ -98,13 +105,10 @@ storefront, prices in cedis), [Jhay's Media](https://jhaysmedia.vercel.app)
   features for a cross-platform iOS and Android e-commerce app in React Native
   and Firebase.
 
-## Education
-
-- Cybersecurity, Accra Technical University (in progress, expected Aug 2027)
-- HND in Computer Science, Second Class Upper, Accra Technical University (2022 to 2025)
-
 ## Contact
 
 For roles or freelance work, email
 [obengebenezer01@gmail.com](mailto:obengebenezer01@gmail.com) or see the
 [portfolio](https://ikedid.vercel.app), which has both CVs.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b4261,100:1a1b27&height=100&section=footer" alt="" width="100%" />
