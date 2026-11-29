@@ -144,6 +144,11 @@ storefront, prices in cedis), [Jhay's Media](https://jhaysmedia.vercel.app)
 ### Recent public activity
 
 <!--START_SECTION:activity-->
+1. 🗣 Commented on [#1238](https://github.com/jo-duchan/tapflow/pull/1238#issuecomment-7241721485) in [jo-duchan/tapflow](https://github.com/jo-duchan/tapflow)
+2. ❌ Closed PR [#1](https://github.com/isaacobenzy/tapflow/pull/1) in [isaacobenzy/tapflow](https://github.com/isaacobenzy/tapflow)
+3. 🗣 Commented on [#1](https://github.com/isaacobenzy/tapflow/pull/1#issuecomment-7241713943) in [isaacobenzy/tapflow](https://github.com/isaacobenzy/tapflow)
+4. 🎉 Merged PR [#1](https://github.com/isaacobenzy/isaacobenzy/pull/1) in [isaacobenzy/isaacobenzy](https://github.com/isaacobenzy/isaacobenzy)
+5. 💪 Opened PR [#1](https://github.com/isaacobenzy/isaacobenzy/pull/1) in [isaacobenzy/isaacobenzy](https://github.com/isaacobenzy/isaacobenzy)
 <!--END_SECTION:activity-->
 
 ## Experience
