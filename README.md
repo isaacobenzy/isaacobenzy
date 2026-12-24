@@ -144,11 +144,11 @@ storefront, prices in cedis), [Jhay's Media](https://jhaysmedia.vercel.app)
 ### Recent public activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1238](https://github.com/jo-duchan/tapflow/pull/1238) in [jo-duchan/tapflow](https://github.com/jo-duchan/tapflow)
-2. 🗣 Commented on [#1238](https://github.com/jo-duchan/tapflow/pull/1238#issuecomment-7273747898) in [jo-duchan/tapflow](https://github.com/jo-duchan/tapflow)
-3. 🗣 Commented on [#1238](https://github.com/jo-duchan/tapflow/pull/1238#issuecomment-7241721485) in [jo-duchan/tapflow](https://github.com/jo-duchan/tapflow)
-4. ❌ Closed PR [#1](https://github.com/isaacobenzy/tapflow/pull/1) in [isaacobenzy/tapflow](https://github.com/isaacobenzy/tapflow)
-5. 🗣 Commented on [#1](https://github.com/isaacobenzy/tapflow/pull/1#issuecomment-7241713943) in [isaacobenzy/tapflow](https://github.com/isaacobenzy/tapflow)
+1. 🎉 Merged PR [#3](https://github.com/isaacobenzy/careerconnect/pull/3) in [isaacobenzy/careerconnect](https://github.com/isaacobenzy/careerconnect)
+2. 💪 Opened PR [#3](https://github.com/isaacobenzy/careerconnect/pull/3) in [isaacobenzy/careerconnect](https://github.com/isaacobenzy/careerconnect)
+3. 🎉 Merged PR [#2](https://github.com/isaacobenzy/careerconnect/pull/2) in [isaacobenzy/careerconnect](https://github.com/isaacobenzy/careerconnect)
+4. 💪 Opened PR [#2](https://github.com/isaacobenzy/careerconnect/pull/2) in [isaacobenzy/careerconnect](https://github.com/isaacobenzy/careerconnect)
+5. 🎉 Merged PR [#21](https://github.com/isaacobenzy/Financial/pull/21) in [isaacobenzy/Financial](https://github.com/isaacobenzy/Financial)
 <!--END_SECTION:activity-->
 
 ## Experience
